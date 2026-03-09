@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Databases
+*.db
+*.sqlite3
+
+# Environment variables
+.env
+
+# Logs
+*.log
+dev_log.txt
+db_debug.txt
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Flask
+instance/
+.webassets-cache
+static/uploads/avatars/*
+!static/uploads/avatars/.gitkeep
+
+# Project Specific Exclusions
+test_avatar.png
+gemini_models.txt
+gemini_result.txt
+temp_check_schema.py
+create_test_img.py
+debug_db.py
+test_gemini.py
+test_openai.py
